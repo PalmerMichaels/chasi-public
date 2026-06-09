@@ -1,0 +1,29 @@
+{
+  "name": "chasi-public-clean-room-demo",
+  "version": "1.0.0",
+  "description": "Clean-room TypeScript demo of an AI revenue engine for equipment sales workflows.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "equipment-revenue-demo": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "node dist/index.js",
+    "demo:json": "node dist/index.js --json",
+    "test": "npm run build && node --test dist/validation.test.js",
+    "validate": "npm run test && npm run demo"
+  },
+  "keywords": [
+    "clean-room",
+    "typescript",
+    "equipment",
+    "sales-workflow",
+    "mock-integrations"
+  ],
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "typescript": "^5.8.3"
+  }
+}
